@@ -1,17 +1,70 @@
-<<<<<<< HEAD
-# PokeX
-A Chrome extension to manage Pokémon RPG character sheets directly in-game.
-=======
-# React + Vite
+🧩 Pokémon RPG Sheet Manager - Chrome Extension
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Chrome extension built to help RPG players and game masters manage Pokémon character sheets quickly and easily, right inside the browser.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📋 Create and edit Pokémon RPG character sheets
 
-## Expanding the ESLint configuration
+🔍 Search for Pokémon details (name, type, stats, abilities)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 46afe53 (first commit)
+💾 Save and load sheets locally
+
+🎨 Clean and responsive UI built with React
+
+⚡ Integrated as a Chrome extension for quick access during RPG sessions
+
+🛠️ Tech Stack
+
+React
+
+JavaScript (ES6+)
+
+CSS3 (or whichever styling library you used)
+
+Chrome Extensions API
+
+Git
+
+📦 Installation & Usage
+Option 1 – Install from dist branch (recommended)
+
+Clone the repository and switch to the dist branch:
+
+git clone -b dist https://github.com/Thimanbas/pokemon-rpg-extension.git
+cd pokemon-rpg-extension
+
+
+Open Chrome and go to chrome://extensions/
+
+Enable Developer mode
+
+Click Load unpacked
+
+Select the project folder
+
+Option 2 – Build locally from source
+
+Clone the repository:
+
+git clone [https://github.com/Thimanbas/pokemon-rpg-extension.git](https://github.com/Thimanbas/PokeX.git)
+
+
+Install dependencies:
+
+npm install
+
+
+Build the extension:
+
+npm run build
+
+
+Load the build/ folder into Chrome (same steps as above).
+
+🖼️ Demo
+
+<img width="289" height="349" alt="image" src="https://github.com/user-attachments/assets/4ea0cbab-6e46-4293-99ad-fbefba2fa743" />
+<img width="264" height="472" alt="image" src="https://github.com/user-attachments/assets/d4006d46-ba93-4d4a-b8b1-c498544ab74b" />
+<img width="788" height="649" alt="image" src="https://github.com/user-attachments/assets/fd13c6b4-cdf3-43a3-935b-930d72a96204" />
+
